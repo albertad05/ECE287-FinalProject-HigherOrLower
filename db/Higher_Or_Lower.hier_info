@@ -1,0 +1,589 @@
+|Higher_Or_Lower
+CLOCK_50 => clk.IN2
+HEX0[0] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[1] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[2] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[3] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[4] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[5] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[6] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[0] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[1] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[2] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[3] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[4] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[5] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX1[6] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX2[0] <= <VCC>
+HEX2[1] <= <VCC>
+HEX2[2] <= gameOver.DB_MAX_OUTPUT_PORT_TYPE
+HEX2[3] <= gameOver.DB_MAX_OUTPUT_PORT_TYPE
+HEX2[4] <= gameOver.DB_MAX_OUTPUT_PORT_TYPE
+HEX2[5] <= gameOver.DB_MAX_OUTPUT_PORT_TYPE
+HEX2[6] <= <VCC>
+HEX4[0] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[1] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[2] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[3] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[4] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[5] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX4[6] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX5[0] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX5[1] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX5[2] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX5[3] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX5[4] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX5[5] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+HEX5[6] <= comb.DB_MAX_OUTPUT_PORT_TYPE
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[0] => comb.OUTPUTSELECT
+KEY[1] => tick_d.DATAIN
+KEY[1] => tick_pressed.IN1
+KEY[2] => S.OUTPUTSELECT
+KEY[2] => S.OUTPUTSELECT
+KEY[2] => S.OUTPUTSELECT
+KEY[2] => S.OUTPUTSELECT
+KEY[2] => S.OUTPUTSELECT
+KEY[2] => S.OUTPUTSELECT
+KEY[2] => S.OUTPUTSELECT
+KEY[2] => S.OUTPUTSELECT
+KEY[2] => S.OUTPUTSELECT
+KEY[2] => S.OUTPUTSELECT
+KEY[2] => S.OUTPUTSELECT
+KEY[2] => S.OUTPUTSELECT
+KEY[2] => S.OUTPUTSELECT
+KEY[2] => S.OUTPUTSELECT
+KEY[2] => S.START.DATAIN
+KEY[3] => rst.IN1
+LEDR[0] <= <VCC>
+LEDR[1] <= <VCC>
+LEDR[2] <= <VCC>
+LEDR[3] <= <VCC>
+LEDR[4] <= <VCC>
+LEDR[5] <= <VCC>
+LEDR[6] <= <VCC>
+LEDR[7] <= <VCC>
+LEDR[8] <= <VCC>
+LEDR[9] <= <VCC>
+SW[0] => player1Score.OUTPUTSELECT
+SW[0] => player1Score.OUTPUTSELECT
+SW[0] => player1Score.OUTPUTSELECT
+SW[0] => player1Score.OUTPUTSELECT
+SW[0] => player1Score.OUTPUTSELECT
+SW[0] => player1Score.OUTPUTSELECT
+SW[0] => player2Score.OUTPUTSELECT
+SW[0] => player2Score.OUTPUTSELECT
+SW[0] => player2Score.OUTPUTSELECT
+SW[0] => player2Score.OUTPUTSELECT
+SW[0] => player2Score.OUTPUTSELECT
+SW[0] => player2Score.OUTPUTSELECT
+SW[0] => playerTurn.OUTPUTSELECT
+SW[1] => ~NO_FANOUT~
+SW[2] => ~NO_FANOUT~
+SW[3] => ~NO_FANOUT~
+SW[4] => ~NO_FANOUT~
+SW[5] => ~NO_FANOUT~
+SW[6] => ~NO_FANOUT~
+SW[7] => ~NO_FANOUT~
+SW[8] => ~NO_FANOUT~
+SW[9] => ~NO_FANOUT~
+
+
+|Higher_Or_Lower|card_display:cd
+val[0] => card_digit[0].IN1
+val[1] => card_digit[1].IN1
+val[2] => card_digit[2].IN1
+val[3] => card_digit[3].IN1
+val[4] => suit_digit[0].IN1
+val[5] => suit_digit[1].IN1
+val[6] => ~NO_FANOUT~
+val[7] => ~NO_FANOUT~
+seg7_dig0[0] <= seven_segment_card:dig0.port1
+seg7_dig0[1] <= seven_segment_card:dig0.port1
+seg7_dig0[2] <= seven_segment_card:dig0.port1
+seg7_dig0[3] <= seven_segment_card:dig0.port1
+seg7_dig0[4] <= seven_segment_card:dig0.port1
+seg7_dig0[5] <= seven_segment_card:dig0.port1
+seg7_dig0[6] <= seven_segment_card:dig0.port1
+seg7_dig1[0] <= seven_segment_suit:dig1.port1
+seg7_dig1[1] <= seven_segment_suit:dig1.port1
+seg7_dig1[2] <= seven_segment_suit:dig1.port1
+seg7_dig1[3] <= seven_segment_suit:dig1.port1
+seg7_dig1[4] <= seven_segment_suit:dig1.port1
+seg7_dig1[5] <= seven_segment_suit:dig1.port1
+seg7_dig1[6] <= seven_segment_suit:dig1.port1
+
+
+|Higher_Or_Lower|card_display:cd|seven_segment_suit:dig1
+i[0] => Decoder0.IN3
+i[1] => Decoder0.IN2
+i[1] => Decoder1.IN2
+i[2] => Decoder0.IN1
+i[2] => Decoder1.IN1
+i[3] => Decoder0.IN0
+i[3] => Decoder1.IN0
+o[0] <= Decoder1.DB_MAX_OUTPUT_PORT_TYPE
+o[1] <= Decoder1.DB_MAX_OUTPUT_PORT_TYPE
+o[2] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+o[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+o[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+o[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+o[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Higher_Or_Lower|card_display:cd|seven_segment_card:dig0
+i[0] => Decoder0.IN3
+i[1] => Decoder0.IN2
+i[2] => Decoder0.IN1
+i[3] => Decoder0.IN0
+o[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+o[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+o[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+o[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+o[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+o[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+o[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Higher_Or_Lower|two_dig_display:pd
+val[0] => Mod0.IN11
+val[0] => Div0.IN11
+val[1] => Mod0.IN10
+val[1] => Div0.IN10
+val[2] => Mod0.IN9
+val[2] => Div0.IN9
+val[3] => Mod0.IN8
+val[3] => Div0.IN8
+val[4] => Mod0.IN7
+val[4] => Div0.IN7
+val[5] => Mod0.IN6
+val[5] => Div0.IN6
+val[6] => Mod0.IN5
+val[6] => Div0.IN5
+val[7] => Mod0.IN4
+val[7] => Div0.IN4
+seg7_dig0[0] <= seven_segment:dig0.port1
+seg7_dig0[1] <= seven_segment:dig0.port1
+seg7_dig0[2] <= seven_segment:dig0.port1
+seg7_dig0[3] <= seven_segment:dig0.port1
+seg7_dig0[4] <= seven_segment:dig0.port1
+seg7_dig0[5] <= seven_segment:dig0.port1
+seg7_dig0[6] <= seven_segment:dig0.port1
+seg7_dig1[0] <= seven_segment:dig1.port1
+seg7_dig1[1] <= seven_segment:dig1.port1
+seg7_dig1[2] <= seven_segment:dig1.port1
+seg7_dig1[3] <= seven_segment:dig1.port1
+seg7_dig1[4] <= seven_segment:dig1.port1
+seg7_dig1[5] <= seven_segment:dig1.port1
+seg7_dig1[6] <= seven_segment:dig1.port1
+
+
+|Higher_Or_Lower|two_dig_display:pd|seven_segment:dig1
+i[0] => Decoder0.IN3
+i[1] => Decoder0.IN2
+i[2] => Decoder0.IN1
+i[3] => Decoder0.IN0
+o[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+o[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+o[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+o[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+o[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+o[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+o[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Higher_Or_Lower|two_dig_display:pd|seven_segment:dig0
+i[0] => Decoder0.IN3
+i[1] => Decoder0.IN2
+i[2] => Decoder0.IN1
+i[3] => Decoder0.IN0
+o[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+o[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+o[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+o[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+o[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+o[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+o[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Higher_Or_Lower|two_dig_display:pd2
+val[0] => Mod0.IN11
+val[0] => Div0.IN11
+val[1] => Mod0.IN10
+val[1] => Div0.IN10
+val[2] => Mod0.IN9
+val[2] => Div0.IN9
+val[3] => Mod0.IN8
+val[3] => Div0.IN8
+val[4] => Mod0.IN7
+val[4] => Div0.IN7
+val[5] => Mod0.IN6
+val[5] => Div0.IN6
+val[6] => Mod0.IN5
+val[6] => Div0.IN5
+val[7] => Mod0.IN4
+val[7] => Div0.IN4
+seg7_dig0[0] <= seven_segment:dig0.port1
+seg7_dig0[1] <= seven_segment:dig0.port1
+seg7_dig0[2] <= seven_segment:dig0.port1
+seg7_dig0[3] <= seven_segment:dig0.port1
+seg7_dig0[4] <= seven_segment:dig0.port1
+seg7_dig0[5] <= seven_segment:dig0.port1
+seg7_dig0[6] <= seven_segment:dig0.port1
+seg7_dig1[0] <= seven_segment:dig1.port1
+seg7_dig1[1] <= seven_segment:dig1.port1
+seg7_dig1[2] <= seven_segment:dig1.port1
+seg7_dig1[3] <= seven_segment:dig1.port1
+seg7_dig1[4] <= seven_segment:dig1.port1
+seg7_dig1[5] <= seven_segment:dig1.port1
+seg7_dig1[6] <= seven_segment:dig1.port1
+
+
+|Higher_Or_Lower|two_dig_display:pd2|seven_segment:dig1
+i[0] => Decoder0.IN3
+i[1] => Decoder0.IN2
+i[2] => Decoder0.IN1
+i[3] => Decoder0.IN0
+o[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+o[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+o[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+o[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+o[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+o[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+o[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Higher_Or_Lower|two_dig_display:pd2|seven_segment:dig0
+i[0] => Decoder0.IN3
+i[1] => Decoder0.IN2
+i[2] => Decoder0.IN1
+i[3] => Decoder0.IN0
+o[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+o[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+o[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+o[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+o[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+o[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+o[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Higher_Or_Lower|two_dig_display:score1
+val[0] => Mod0.IN11
+val[0] => Div0.IN11
+val[1] => Mod0.IN10
+val[1] => Div0.IN10
+val[2] => Mod0.IN9
+val[2] => Div0.IN9
+val[3] => Mod0.IN8
+val[3] => Div0.IN8
+val[4] => Mod0.IN7
+val[4] => Div0.IN7
+val[5] => Mod0.IN6
+val[5] => Div0.IN6
+val[6] => Mod0.IN5
+val[6] => Div0.IN5
+val[7] => Mod0.IN4
+val[7] => Div0.IN4
+seg7_dig0[0] <= seven_segment:dig0.port1
+seg7_dig0[1] <= seven_segment:dig0.port1
+seg7_dig0[2] <= seven_segment:dig0.port1
+seg7_dig0[3] <= seven_segment:dig0.port1
+seg7_dig0[4] <= seven_segment:dig0.port1
+seg7_dig0[5] <= seven_segment:dig0.port1
+seg7_dig0[6] <= seven_segment:dig0.port1
+seg7_dig1[0] <= seven_segment:dig1.port1
+seg7_dig1[1] <= seven_segment:dig1.port1
+seg7_dig1[2] <= seven_segment:dig1.port1
+seg7_dig1[3] <= seven_segment:dig1.port1
+seg7_dig1[4] <= seven_segment:dig1.port1
+seg7_dig1[5] <= seven_segment:dig1.port1
+seg7_dig1[6] <= seven_segment:dig1.port1
+
+
+|Higher_Or_Lower|two_dig_display:score1|seven_segment:dig1
+i[0] => Decoder0.IN3
+i[1] => Decoder0.IN2
+i[2] => Decoder0.IN1
+i[3] => Decoder0.IN0
+o[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+o[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+o[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+o[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+o[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+o[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+o[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Higher_Or_Lower|two_dig_display:score1|seven_segment:dig0
+i[0] => Decoder0.IN3
+i[1] => Decoder0.IN2
+i[2] => Decoder0.IN1
+i[3] => Decoder0.IN0
+o[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+o[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+o[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+o[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+o[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+o[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+o[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Higher_Or_Lower|two_dig_display:score2
+val[0] => Mod0.IN11
+val[0] => Div0.IN11
+val[1] => Mod0.IN10
+val[1] => Div0.IN10
+val[2] => Mod0.IN9
+val[2] => Div0.IN9
+val[3] => Mod0.IN8
+val[3] => Div0.IN8
+val[4] => Mod0.IN7
+val[4] => Div0.IN7
+val[5] => Mod0.IN6
+val[5] => Div0.IN6
+val[6] => Mod0.IN5
+val[6] => Div0.IN5
+val[7] => Mod0.IN4
+val[7] => Div0.IN4
+seg7_dig0[0] <= seven_segment:dig0.port1
+seg7_dig0[1] <= seven_segment:dig0.port1
+seg7_dig0[2] <= seven_segment:dig0.port1
+seg7_dig0[3] <= seven_segment:dig0.port1
+seg7_dig0[4] <= seven_segment:dig0.port1
+seg7_dig0[5] <= seven_segment:dig0.port1
+seg7_dig0[6] <= seven_segment:dig0.port1
+seg7_dig1[0] <= seven_segment:dig1.port1
+seg7_dig1[1] <= seven_segment:dig1.port1
+seg7_dig1[2] <= seven_segment:dig1.port1
+seg7_dig1[3] <= seven_segment:dig1.port1
+seg7_dig1[4] <= seven_segment:dig1.port1
+seg7_dig1[5] <= seven_segment:dig1.port1
+seg7_dig1[6] <= seven_segment:dig1.port1
+
+
+|Higher_Or_Lower|two_dig_display:score2|seven_segment:dig1
+i[0] => Decoder0.IN3
+i[1] => Decoder0.IN2
+i[2] => Decoder0.IN1
+i[3] => Decoder0.IN0
+o[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+o[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+o[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+o[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+o[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+o[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+o[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Higher_Or_Lower|two_dig_display:score2|seven_segment:dig0
+i[0] => Decoder0.IN3
+i[1] => Decoder0.IN2
+i[2] => Decoder0.IN1
+i[3] => Decoder0.IN0
+o[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+o[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+o[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+o[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+o[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+o[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+o[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Higher_Or_Lower|Deck:deck
+address[0] => address[0].IN1
+address[1] => address[1].IN1
+address[2] => address[2].IN1
+address[3] => address[3].IN1
+address[4] => address[4].IN1
+address[5] => address[5].IN1
+clock => clock.IN1
+data[0] => data[0].IN1
+data[1] => data[1].IN1
+data[2] => data[2].IN1
+data[3] => data[3].IN1
+data[4] => data[4].IN1
+data[5] => data[5].IN1
+wren => wren.IN1
+q[0] <= altsyncram:altsyncram_component.q_a
+q[1] <= altsyncram:altsyncram_component.q_a
+q[2] <= altsyncram:altsyncram_component.q_a
+q[3] <= altsyncram:altsyncram_component.q_a
+q[4] <= altsyncram:altsyncram_component.q_a
+q[5] <= altsyncram:altsyncram_component.q_a
+
+
+|Higher_Or_Lower|Deck:deck|altsyncram:altsyncram_component
+wren_a => altsyncram_5lo1:auto_generated.wren_a
+rden_a => ~NO_FANOUT~
+wren_b => ~NO_FANOUT~
+rden_b => ~NO_FANOUT~
+data_a[0] => altsyncram_5lo1:auto_generated.data_a[0]
+data_a[1] => altsyncram_5lo1:auto_generated.data_a[1]
+data_a[2] => altsyncram_5lo1:auto_generated.data_a[2]
+data_a[3] => altsyncram_5lo1:auto_generated.data_a[3]
+data_a[4] => altsyncram_5lo1:auto_generated.data_a[4]
+data_a[5] => altsyncram_5lo1:auto_generated.data_a[5]
+data_b[0] => ~NO_FANOUT~
+address_a[0] => altsyncram_5lo1:auto_generated.address_a[0]
+address_a[1] => altsyncram_5lo1:auto_generated.address_a[1]
+address_a[2] => altsyncram_5lo1:auto_generated.address_a[2]
+address_a[3] => altsyncram_5lo1:auto_generated.address_a[3]
+address_a[4] => altsyncram_5lo1:auto_generated.address_a[4]
+address_a[5] => altsyncram_5lo1:auto_generated.address_a[5]
+address_b[0] => ~NO_FANOUT~
+addressstall_a => ~NO_FANOUT~
+addressstall_b => ~NO_FANOUT~
+clock0 => altsyncram_5lo1:auto_generated.clock0
+clock1 => ~NO_FANOUT~
+clocken0 => ~NO_FANOUT~
+clocken1 => ~NO_FANOUT~
+clocken2 => ~NO_FANOUT~
+clocken3 => ~NO_FANOUT~
+aclr0 => ~NO_FANOUT~
+aclr1 => ~NO_FANOUT~
+byteena_a[0] => ~NO_FANOUT~
+byteena_b[0] => ~NO_FANOUT~
+q_a[0] <= altsyncram_5lo1:auto_generated.q_a[0]
+q_a[1] <= altsyncram_5lo1:auto_generated.q_a[1]
+q_a[2] <= altsyncram_5lo1:auto_generated.q_a[2]
+q_a[3] <= altsyncram_5lo1:auto_generated.q_a[3]
+q_a[4] <= altsyncram_5lo1:auto_generated.q_a[4]
+q_a[5] <= altsyncram_5lo1:auto_generated.q_a[5]
+q_b[0] <= <GND>
+eccstatus[0] <= <GND>
+eccstatus[1] <= <GND>
+eccstatus[2] <= <GND>
+
+
+|Higher_Or_Lower|Deck:deck|altsyncram:altsyncram_component|altsyncram_5lo1:auto_generated
+address_a[0] => ram_block1a0.PORTAADDR
+address_a[0] => ram_block1a1.PORTAADDR
+address_a[0] => ram_block1a2.PORTAADDR
+address_a[0] => ram_block1a3.PORTAADDR
+address_a[0] => ram_block1a4.PORTAADDR
+address_a[0] => ram_block1a5.PORTAADDR
+address_a[1] => ram_block1a0.PORTAADDR1
+address_a[1] => ram_block1a1.PORTAADDR1
+address_a[1] => ram_block1a2.PORTAADDR1
+address_a[1] => ram_block1a3.PORTAADDR1
+address_a[1] => ram_block1a4.PORTAADDR1
+address_a[1] => ram_block1a5.PORTAADDR1
+address_a[2] => ram_block1a0.PORTAADDR2
+address_a[2] => ram_block1a1.PORTAADDR2
+address_a[2] => ram_block1a2.PORTAADDR2
+address_a[2] => ram_block1a3.PORTAADDR2
+address_a[2] => ram_block1a4.PORTAADDR2
+address_a[2] => ram_block1a5.PORTAADDR2
+address_a[3] => ram_block1a0.PORTAADDR3
+address_a[3] => ram_block1a1.PORTAADDR3
+address_a[3] => ram_block1a2.PORTAADDR3
+address_a[3] => ram_block1a3.PORTAADDR3
+address_a[3] => ram_block1a4.PORTAADDR3
+address_a[3] => ram_block1a5.PORTAADDR3
+address_a[4] => ram_block1a0.PORTAADDR4
+address_a[4] => ram_block1a1.PORTAADDR4
+address_a[4] => ram_block1a2.PORTAADDR4
+address_a[4] => ram_block1a3.PORTAADDR4
+address_a[4] => ram_block1a4.PORTAADDR4
+address_a[4] => ram_block1a5.PORTAADDR4
+address_a[5] => ram_block1a0.PORTAADDR5
+address_a[5] => ram_block1a1.PORTAADDR5
+address_a[5] => ram_block1a2.PORTAADDR5
+address_a[5] => ram_block1a3.PORTAADDR5
+address_a[5] => ram_block1a4.PORTAADDR5
+address_a[5] => ram_block1a5.PORTAADDR5
+clock0 => ram_block1a0.CLK0
+clock0 => ram_block1a1.CLK0
+clock0 => ram_block1a2.CLK0
+clock0 => ram_block1a3.CLK0
+clock0 => ram_block1a4.CLK0
+clock0 => ram_block1a5.CLK0
+data_a[0] => ram_block1a0.PORTADATAIN
+data_a[1] => ram_block1a1.PORTADATAIN
+data_a[2] => ram_block1a2.PORTADATAIN
+data_a[3] => ram_block1a3.PORTADATAIN
+data_a[4] => ram_block1a4.PORTADATAIN
+data_a[5] => ram_block1a5.PORTADATAIN
+q_a[0] <= ram_block1a0.PORTADATAOUT
+q_a[1] <= ram_block1a1.PORTADATAOUT
+q_a[2] <= ram_block1a2.PORTADATAOUT
+q_a[3] <= ram_block1a3.PORTADATAOUT
+q_a[4] <= ram_block1a4.PORTADATAOUT
+q_a[5] <= ram_block1a5.PORTADATAOUT
+wren_a => ram_block1a0.PORTAWE
+wren_a => ram_block1a1.PORTAWE
+wren_a => ram_block1a2.PORTAWE
+wren_a => ram_block1a3.PORTAWE
+wren_a => ram_block1a4.PORTAWE
+wren_a => ram_block1a5.PORTAWE
+
+
+|Higher_Or_Lower|random_address:Random
+clk => valid~reg0.CLK
+clk => rand_out[0]~reg0.CLK
+clk => rand_out[1]~reg0.CLK
+clk => rand_out[2]~reg0.CLK
+clk => rand_out[3]~reg0.CLK
+clk => rand_out[4]~reg0.CLK
+clk => rand_out[5]~reg0.CLK
+clk => lfsr[0].CLK
+clk => lfsr[1].CLK
+clk => lfsr[2].CLK
+clk => lfsr[3].CLK
+clk => lfsr[4].CLK
+clk => lfsr[5].CLK
+rst => valid~reg0.ACLR
+rst => rand_out[0]~reg0.PRESET
+rst => rand_out[1]~reg0.ACLR
+rst => rand_out[2]~reg0.ACLR
+rst => rand_out[3]~reg0.ACLR
+rst => rand_out[4]~reg0.ACLR
+rst => rand_out[5]~reg0.ACLR
+rst => lfsr[0].PRESET
+rst => lfsr[1].ACLR
+rst => lfsr[2].PRESET
+rst => lfsr[3].PRESET
+rst => lfsr[4].PRESET
+rst => lfsr[5].ACLR
+en => valid.OUTPUTSELECT
+en => rand_out[5]~reg0.ENA
+en => rand_out[4]~reg0.ENA
+en => rand_out[3]~reg0.ENA
+en => rand_out[2]~reg0.ENA
+en => rand_out[1]~reg0.ENA
+en => rand_out[0]~reg0.ENA
+rand_out[0] <= rand_out[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rand_out[1] <= rand_out[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rand_out[2] <= rand_out[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rand_out[3] <= rand_out[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rand_out[4] <= rand_out[4]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+rand_out[5] <= rand_out[5]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+valid <= valid~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+

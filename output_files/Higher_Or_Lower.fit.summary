@@ -1,0 +1,20 @@
+Fitter Status : Successful - Thu Dec  3 14:48:37 2026
+Quartus Prime Version : 23.1std.1 Build 993 05/14/2024 SC Lite Edition
+Revision Name : Higher_Or_Lower
+Top-level Entity Name : Higher_Or_Lower
+Family : Cyclone V
+Device : 5CSEMA5F31C6
+Timing Models : Final
+Logic utilization (in ALMs) : 191 / 32,070 ( < 1 % )
+Total registers : 86
+Total pins : 60 / 457 ( 13 % )
+Total virtual pins : 0
+Total block memory bits : 312 / 4,065,280 ( < 1 % )
+Total RAM Blocks : 1 / 397 ( < 1 % )
+Total DSP Blocks : 0 / 87 ( 0 % )
+Total HSSI RX PCSs : 0
+Total HSSI PMA RX Deserializers : 0
+Total HSSI TX PCSs : 0
+Total HSSI PMA TX Serializers : 0
+Total PLLs : 0 / 6 ( 0 % )
+Total DLLs : 0 / 4 ( 0 % )

@@ -1,0 +1,2 @@
+Warning (10268): Verilog HDL information at Higher_Or_Lower.v(255): always construct contains both blocking and non-blocking assignments File: M:/ECE_287/Final_Project/Higher_Or_Lower.v Line: 255
+Info (10281): Verilog HDL Declaration information at Higher_Or_Lower.v(111): object "start" differs only in case from object "START" in the same scope File: M:/ECE_287/Final_Project/Higher_Or_Lower.v Line: 111
