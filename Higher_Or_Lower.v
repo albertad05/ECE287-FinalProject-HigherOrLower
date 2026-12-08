@@ -135,6 +135,7 @@ wire valid;
 reg [7:0] cardOne;
 reg [7:0] cardTwo;
 reg enableRand;
+reg [9:0] shuffleCount;
 
 /* memory signals */
 reg [5:0] mem_addr;
@@ -146,9 +147,9 @@ reg mem_wren;
 reg [7:0]seven_seg_in;
 
 /* FSM signals and parameters */
-reg [4:0] S;
-reg [4:0] NS;
-localparam [4:0] START        = 5'd0,
+reg [5:0] S;
+reg [5:0] NS;
+localparam [5:0] START        = 5'd0,
                  READFIRST    = 5'd1,
                  WAITFIRST1   = 5'd2,
                  WAITFIRST2   = 5'd3,
@@ -158,11 +159,14 @@ localparam [4:0] START        = 5'd0,
                  WRITEFIRST   = 5'd7,
                  WRITESECOND  = 5'd8,
                  STARTGAME    = 5'd9,
-                 WAIT         = 5'd10,
-                 SCORE        = 5'd11,
-                 READ         = 5'd12,
-					  END				= 5'd13,
-                 ERROR        = 5'd14;
+					  WAITSTART1	= 5'd10,
+					  WAITSTART2	= 5'd11,
+                 WAIT         = 5'd12,
+					  WAIT2        = 5'd13,
+                 SCORE        = 5'd14,
+                 READ         = 5'd15,
+					  END				= 5'd16,
+                 ERROR        = 5'd17;
 
 /* players */
 reg playerTurn;
@@ -243,9 +247,12 @@ always @(*) begin
         WAITSECOND2: NS = WRITEFIRST;
         WRITEFIRST:  NS = WRITESECOND;
         WRITESECOND: NS = STARTGAME;
-        STARTGAME:   NS = (currAddr >= 6'd51) ? READ : READFIRST;
+        STARTGAME:   NS = (shuffleCount >= 10'd1000 && currAddr >= 6'd51) ? WAITSTART1 : READFIRST;
+		  WAITSTART1:	NS = WAITSTART2;
+		  WAITSTART2:	NS = READ;
         READ:        NS = (done) ? END : WAIT;
-        WAIT:        NS = SCORE;
+        WAIT:        NS = WAIT2;
+		  WAIT2:			NS = SCORE;
         SCORE:       NS = READ;
 		  END:			NS = END;
         ERROR:       NS = ERROR;
@@ -278,6 +285,7 @@ begin
 				 done       <= 1'b0;
 				 enableRand <= 1'b0;
 				 gameOver 	<= 1'b0;
+				 shuffleCount <= 10'd0;
 			end
 
 			READFIRST: begin
@@ -339,19 +347,30 @@ begin
 					
 					if (currAddr >= 6'd51)
 						begin
-							mem_addr <= 8'b0;
-							currAddr <= 8'b0;
-							mem_in <= 8'b0;
-							
-							playerTurn <= 1'b0;
-							player1Score <= 6'b0;
-							player2Score <= 6'b0;
-							
-							seven_seg_in <= mem_out;
-							prevCard <= mem_out;
+							if (shuffleCount >= 10'd1000)
+							begin
+								mem_addr <= 8'b0;
+								currAddr <= 8'b0;
+								mem_in <= 8'b0;
+								
+								playerTurn <= 1'b0;
+								player1Score <= 6'b0;
+								player2Score <= 6'b0;
+							end else begin
+								shuffleCount <= shuffleCount + 10'b1;
+								currAddr <= 8'b0;
+							end
 						end
 					else currAddr <= currAddr + 6'd1;
 				end
+			WAITSTART1: begin
+				mem_wren <= 1'b0;
+			end
+
+			WAITSTART2: begin
+				seven_seg_in <= mem_out;
+				prevCard     <= mem_out;
+			end
 
 			/* Game States Below*/
 			READ:
